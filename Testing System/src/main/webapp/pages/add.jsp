@@ -5,14 +5,14 @@
     <link rel="stylesheet" type="text/css" href="pages/style.css" />
 </head>
 <body>
-<form>
+<form method="post">
     <div class="container">
         <h1>Register</h1>
         <p>Please fill in this form to create an account.</p>
         <hr>
 
-        <label for="email"><b>Email</b></label>
-        <input type="text" placeholder="Enter Email" name="email" required>
+        <label for="username"><b>Username</b></label>
+        <input type="text" placeholder="Enter uername" name="username" required>
 
         <label for="psw"><b>Password</b></label>
         <input type="password" placeholder="Enter Password" name="psw" required>
@@ -25,7 +25,7 @@
     </div>
 
     <div class="container signin">
-        <p>Already have an account? <a href="#">Sign in</a>.</p>
+        <p>Already have an account? <a href="/singin">Sign in</a>.</p>
     </div>
 </form>
 </body>
